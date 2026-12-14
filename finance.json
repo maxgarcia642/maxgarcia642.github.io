@@ -2,7 +2,7 @@
   "sectionTitle": "The Financial Liberty Project",
   "sectionTagline": "Verified research, real deliverables, honest flags. Patience pays. 🦞",
   "marketPulse": {
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-14",
     "note": "Top 50 across five value groups. Crypto and currencies refresh live in your browser (CoinGecko + ECB/Frankfurter. Free, keyless). Metals, energy, agriculture, and indices are exchange benchmarks auto-refreshed once a day by this repo's own CI (Yahoo Finance). Dated context, not a quote feed. Trading-card grading stats moved to the Card Collecting work below, where they belong.",
     "groups": [
       {
@@ -36,111 +36,111 @@
         "id": "btc",
         "group": "crypto",
         "label": "Bitcoin",
-        "value": "$48,441",
-        "usdPerUnit": 48441,
+        "value": "$47,219",
+        "usdPerUnit": 47219,
         "live": true,
         "coingeckoId": "bitcoin",
         "context": "ATH $126,198 Oct 6 2025; 2026 has been a crypto-winter year.",
-        "raw": 48441
+        "raw": 47219
       },
       {
         "id": "eth",
         "group": "crypto",
         "label": "Ethereum",
-        "value": "$1,487",
-        "usdPerUnit": 1486.84,
+        "value": "$1,469",
+        "usdPerUnit": 1468.54,
         "live": true,
         "coingeckoId": "ethereum",
         "context": "ATH $4,953 Aug 24 2025. Leads the recovery narrative.",
-        "raw": 1486.84
+        "raw": 1468.54
       },
       {
         "id": "sol",
         "group": "crypto",
         "label": "Solana",
-        "value": "$58.35",
-        "usdPerUnit": 58.35,
+        "value": "$57.68",
+        "usdPerUnit": 57.68,
         "live": true,
         "coingeckoId": "solana",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 58.35
+        "raw": 57.68
       },
       {
         "id": "xrp",
         "group": "crypto",
         "label": "XRP",
-        "value": "$0.7907",
-        "usdPerUnit": 0.790658,
+        "value": "$0.7829",
+        "usdPerUnit": 0.782906,
         "live": true,
         "coingeckoId": "ripple",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 0.790658
+        "raw": 0.782906
       },
       {
         "id": "doge",
         "group": "crypto",
         "label": "Dogecoin",
-        "value": "$0.0487",
-        "usdPerUnit": 0.04865296,
+        "value": "$0.0481",
+        "usdPerUnit": 0.04805041,
         "live": true,
         "coingeckoId": "dogecoin",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 0.04865296
+        "raw": 0.04805041
       },
       {
         "id": "ltc",
         "group": "crypto",
         "label": "Litecoin",
-        "value": "$40.12",
-        "usdPerUnit": 40.12,
+        "value": "$40.19",
+        "usdPerUnit": 40.19,
         "live": true,
         "coingeckoId": "litecoin",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 40.12
+        "raw": 40.19
       },
       {
         "id": "bnb",
         "group": "crypto",
         "label": "BNB",
-        "value": "$457",
-        "usdPerUnit": 456.68,
+        "value": "$445",
+        "usdPerUnit": 444.91,
         "live": true,
         "coingeckoId": "binancecoin",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 456.68
+        "raw": 444.91
       },
       {
         "id": "ada",
         "group": "crypto",
         "label": "Cardano",
-        "value": "$0.1251",
-        "usdPerUnit": 0.125057,
+        "value": "$0.1248",
+        "usdPerUnit": 0.124847,
         "live": true,
         "coingeckoId": "cardano",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 0.125057
+        "raw": 0.124847
       },
       {
         "id": "link",
         "group": "crypto",
         "label": "Chainlink",
-        "value": "$7.27",
-        "usdPerUnit": 7.27,
+        "value": "$7.23",
+        "usdPerUnit": 7.23,
         "live": true,
         "coingeckoId": "chainlink",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 7.27
+        "raw": 7.23
       },
       {
         "id": "xmr",
         "group": "crypto",
         "label": "Monero",
-        "value": "$344",
-        "usdPerUnit": 343.65,
+        "value": "$347",
+        "usdPerUnit": 346.88,
         "live": true,
         "coingeckoId": "monero",
         "context": "Privacy coin. Delisted from several majors; volatile liquidity.",
-        "raw": 343.65
+        "raw": 346.88
       },
       {
         "id": "eur",
@@ -256,144 +256,144 @@
         "id": "gold",
         "group": "metals",
         "label": "Gold",
-        "value": "$3,744/oz",
-        "usdPerUnit": 3743.7,
+        "value": "$3,723/oz",
+        "usdPerUnit": 3723.3,
         "live": false,
         "yahoo": "GC=F",
         "context": "Front-month COMEX. Record ~$5,602 Jan 28 2026, then a hard pullback. Elevated and volatile.",
-        "raw": 3743.7
+        "raw": 3723.3
       },
       {
         "id": "silver",
         "group": "metals",
         "label": "Silver",
-        "value": "$43.68/oz",
-        "usdPerUnit": 43.682,
+        "value": "$43.39/oz",
+        "usdPerUnit": 43.385,
         "live": false,
         "yahoo": "SI=F",
         "context": "Nominal record $121.67/oz Jan 29 2026; supply-squeeze era continues.",
-        "raw": 43.682
+        "raw": 43.385
       },
       {
         "id": "platinum",
         "group": "metals",
         "label": "Platinum",
-        "value": "$1,288/oz",
-        "usdPerUnit": 1287.7,
+        "value": "$1,278/oz",
+        "usdPerUnit": 1277.5,
         "live": false,
         "yahoo": "PL=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 1287.7
+        "raw": 1277.5
       },
       {
         "id": "palladium",
         "group": "metals",
         "label": "Palladium",
-        "value": "$909/oz",
-        "usdPerUnit": 909.4,
+        "value": "$901/oz",
+        "usdPerUnit": 901,
         "live": false,
         "yahoo": "PA=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 909.4
+        "raw": 901
       },
       {
         "id": "copper",
         "group": "metals",
         "label": "Copper",
-        "value": "$5.46/lb",
-        "usdPerUnit": 5.464,
+        "value": "$5.43/lb",
+        "usdPerUnit": 5.429,
         "live": false,
         "yahoo": "HG=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 5.464
+        "raw": 5.429
       },
       {
         "id": "aluminum",
         "group": "metals",
         "label": "Aluminum",
-        "value": "$2,791/t",
-        "usdPerUnit": 2791,
+        "value": "$2,775/t",
+        "usdPerUnit": 2775,
         "live": false,
         "yahoo": "ALI=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 2791
+        "raw": 2775
       },
       {
         "id": "wti",
         "group": "metals",
         "label": "Crude Oil (WTI)",
-        "value": "$77.20/bbl",
-        "usdPerUnit": 77.2,
+        "value": "$77.86/bbl",
+        "usdPerUnit": 77.86,
         "live": false,
         "yahoo": "CL=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 77.2
+        "raw": 77.86
       },
       {
         "id": "brent",
         "group": "metals",
         "label": "Crude Oil (Brent)",
-        "value": "$83.04/bbl",
-        "usdPerUnit": 83.04,
+        "value": "$83.84/bbl",
+        "usdPerUnit": 83.84,
         "live": false,
         "yahoo": "BZ=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 83.04
+        "raw": 83.84
       },
       {
         "id": "natgas",
         "group": "metals",
         "label": "Natural Gas",
-        "value": "$3.97/MMBtu",
-        "usdPerUnit": 3.971,
+        "value": "$3.91/MMBtu",
+        "usdPerUnit": 3.907,
         "live": false,
         "yahoo": "NG=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 3.971
+        "raw": 3.907
       },
       {
         "id": "gasoline",
         "group": "metals",
         "label": "Gasoline (RBOB)",
-        "value": "$2.36/gal",
-        "usdPerUnit": 2.3574,
+        "value": "$2.38/gal",
+        "usdPerUnit": 2.375,
         "live": false,
         "yahoo": "RB=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 2.3574
+        "raw": 2.375
       },
       {
         "id": "wheat",
         "group": "agri",
         "label": "Wheat (SRW)",
-        "value": "560¢/bu",
-        "usdPerUnit": 5.6025,
+        "value": "558¢/bu",
+        "usdPerUnit": 5.58,
         "live": false,
         "yahoo": "ZW=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 560.25
+        "raw": 558
       },
       {
         "id": "corn",
         "group": "agri",
         "label": "Corn",
         "value": "444¢/bu",
-        "usdPerUnit": 4.44,
+        "usdPerUnit": 4.4375,
         "live": false,
         "yahoo": "ZC=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 444
+        "raw": 443.75
       },
       {
         "id": "soybeans",
         "group": "agri",
         "label": "Soybeans",
-        "value": "1,264¢/bu",
-        "usdPerUnit": 12.6425,
+        "value": "1,261¢/bu",
+        "usdPerUnit": 12.61,
         "live": false,
         "yahoo": "ZS=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 1264.25
+        "raw": 1261
       },
       {
         "id": "coffee",
@@ -432,34 +432,34 @@
         "id": "cotton",
         "group": "agri",
         "label": "Cotton",
-        "value": "92.23¢/lb",
-        "usdPerUnit": 0.9223,
+        "value": "92.12¢/lb",
+        "usdPerUnit": 0.9212,
         "live": false,
         "yahoo": "CT=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 92.23
+        "raw": 92.12
       },
       {
         "id": "rice",
         "group": "agri",
         "label": "Rough Rice",
-        "value": "$18.51/cwt",
-        "usdPerUnit": 18.51,
+        "value": "$18.42/cwt",
+        "usdPerUnit": 18.415,
         "live": false,
         "yahoo": "ZR=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 18.51
+        "raw": 18.415
       },
       {
         "id": "oats",
         "group": "agri",
         "label": "Oats",
-        "value": "367¢/bu",
-        "usdPerUnit": 3.6675,
+        "value": "366¢/bu",
+        "usdPerUnit": 3.655,
         "live": false,
         "yahoo": "ZO=F",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 366.75
+        "raw": 365.5
       },
       {
         "id": "lumber",
@@ -542,23 +542,23 @@
         "id": "nikkei",
         "group": "indices",
         "label": "Nikkei 225",
-        "value": "57,565",
-        "usdPerUnit": 57564.61,
+        "value": "58,782",
+        "usdPerUnit": 58782.24,
         "live": false,
         "yahoo": "^N225",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 57564.61
+        "raw": 58782.24
       },
       {
         "id": "hangseng",
         "group": "indices",
         "label": "Hang Seng",
-        "value": "22,227",
-        "usdPerUnit": 22227.41,
+        "value": "22,266",
+        "usdPerUnit": 22265.56,
         "live": false,
         "yahoo": "^HSI",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 22227.41
+        "raw": 22265.56
       },
       {
         "id": "vix",
