@@ -2,7 +2,7 @@
   "sectionTitle": "The Financial Liberty Project",
   "sectionTagline": "Verified research, real deliverables, honest flags. Patience pays. 🦞",
   "marketPulse": {
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "note": "Top 50 across five value groups. Crypto and currencies refresh live in your browser (CoinGecko + ECB/Frankfurter. Free, keyless). Metals, energy, agriculture, and indices are exchange benchmarks auto-refreshed once a day by this repo's own CI (Yahoo Finance). Dated context, not a quote feed. Trading-card grading stats moved to the Card Collecting work below, where they belong.",
     "groups": [
       {
@@ -36,111 +36,111 @@
         "id": "btc",
         "group": "crypto",
         "label": "Bitcoin",
-        "value": "$49,471",
-        "usdPerUnit": 49471,
+        "value": "$47,040",
+        "usdPerUnit": 47040,
         "live": true,
         "coingeckoId": "bitcoin",
         "context": "ATH $126,198 Oct 6 2025; 2026 has been a crypto-winter year.",
-        "raw": 49471
+        "raw": 47040
       },
       {
         "id": "eth",
         "group": "crypto",
         "label": "Ethereum",
-        "value": "$1,620",
-        "usdPerUnit": 1619.55,
+        "value": "$1,528",
+        "usdPerUnit": 1527.88,
         "live": true,
         "coingeckoId": "ethereum",
         "context": "ATH $4,953 Aug 24 2025. Leads the recovery narrative.",
-        "raw": 1619.55
+        "raw": 1527.88
       },
       {
         "id": "sol",
         "group": "crypto",
         "label": "Solana",
-        "value": "$60.89",
-        "usdPerUnit": 60.89,
+        "value": "$57.53",
+        "usdPerUnit": 57.53,
         "live": true,
         "coingeckoId": "solana",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 60.89
+        "raw": 57.53
       },
       {
         "id": "xrp",
         "group": "crypto",
         "label": "XRP",
-        "value": "$0.7497",
-        "usdPerUnit": 0.749735,
+        "value": "$0.7211",
+        "usdPerUnit": 0.721132,
         "live": true,
         "coingeckoId": "ripple",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 0.749735
+        "raw": 0.721132
       },
       {
         "id": "doge",
         "group": "crypto",
         "label": "Dogecoin",
-        "value": "$0.0466",
-        "usdPerUnit": 0.04664417,
+        "value": "$0.0437",
+        "usdPerUnit": 0.04373713,
         "live": true,
         "coingeckoId": "dogecoin",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 0.04664417
+        "raw": 0.04373713
       },
       {
         "id": "ltc",
         "group": "crypto",
         "label": "Litecoin",
-        "value": "$40.14",
-        "usdPerUnit": 40.14,
+        "value": "$38.62",
+        "usdPerUnit": 38.62,
         "live": true,
         "coingeckoId": "litecoin",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 40.14
+        "raw": 38.62
       },
       {
         "id": "bnb",
         "group": "crypto",
         "label": "BNB",
-        "value": "$464",
-        "usdPerUnit": 464.25,
+        "value": "$448",
+        "usdPerUnit": 447.72,
         "live": true,
         "coingeckoId": "binancecoin",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 464.25
+        "raw": 447.72
       },
       {
         "id": "ada",
         "group": "crypto",
         "label": "Cardano",
-        "value": "$0.1291",
-        "usdPerUnit": 0.12912,
+        "value": "$0.1182",
+        "usdPerUnit": 0.118184,
         "live": true,
         "coingeckoId": "cardano",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 0.12912
+        "raw": 0.118184
       },
       {
         "id": "link",
         "group": "crypto",
         "label": "Chainlink",
-        "value": "$7.56",
-        "usdPerUnit": 7.56,
+        "value": "$7.06",
+        "usdPerUnit": 7.06,
         "live": true,
         "coingeckoId": "chainlink",
         "context": "Jul 17 2026 (CoinGecko). Refreshes live in-browser and daily via CI.",
-        "raw": 7.56
+        "raw": 7.06
       },
       {
         "id": "xmr",
         "group": "crypto",
         "label": "Monero",
-        "value": "$403",
-        "usdPerUnit": 403.09,
+        "value": "$386",
+        "usdPerUnit": 386.29,
         "live": true,
         "coingeckoId": "monero",
         "context": "Privacy coin. Delisted from several majors; volatile liquidity.",
-        "raw": 403.09
+        "raw": 386.29
       },
       {
         "id": "eur",
@@ -510,11 +510,11 @@
         "group": "indices",
         "label": "Russell 2000",
         "value": "2,621",
-        "usdPerUnit": 2621.442,
+        "usdPerUnit": 2621.4421,
         "live": false,
         "yahoo": "^RUT",
         "context": "Front-month/level, Jul 17 2026 (Yahoo Finance). Auto-refreshed daily via CI. Dated benchmark, not a quote feed.",
-        "raw": 2621.442
+        "raw": 2621.4421
       },
       {
         "id": "ftse",
